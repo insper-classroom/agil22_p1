@@ -1,5 +1,34 @@
 # Prova 1 - 2022
 
+
+├── Q1.md
+├── Q2.md
+├── Q3.md
+├── README.md
+├── classes_prova.md
+├── doc
+│   ├── diagrama.md
+│   └── postman_ex_resposta_esperada.png
+├── pytest.ini
+├── 
+
+└── src
+    ├── app.py **Usada na Q3
+    ├── classes
+    │   ├── __init__.py
+    │   └── rede_social.py ** Usada na Q1
+    ├── main.py
+    ├── model
+    │   ├── __init__.py
+    │   ├── criar_db_reg_padrao.py
+    │   ├── db.py
+    │   └── rede_social.db
+    └── test
+        ├── __init__.py
+        ├── para_postman
+        │   └── Prova_Agil_2022_2.postman_collection.json **Usar no Postman na Q3
+        ├── test_tdd_prova.py
+        └── test_unit_test_prova.py  **Alterar
 ## Projeto Ágil e Programação Eficaz - frente de programação
 
 **Atenção** este projeto de código vale 8.0 pontos. Esta prova é complementada por uma primeira questão feita em papel 
@@ -76,3 +105,4 @@ Existe um *requirements.txt* para comodidade, caso queira usar um *venv.  De qua
 [Q1](./Q1.md)
 [Q2](./Q2.md)
 [Q3](./Q3.md)
+
